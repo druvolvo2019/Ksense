@@ -1,0 +1,110 @@
+.patient-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.patient-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.patient-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.patient-header h3 {
+  margin: 0;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.risk-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.badge-low {
+  background: #d4edda;
+  color: #155724;
+}
+
+.badge-medium {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.badge-high {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.patient-info {
+  margin-bottom: 15px;
+}
+
+.patient-info p {
+  margin: 5px 0;
+  color: #555;
+}
+
+.risk-details {
+  background: #f8f9fa;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.risk-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0;
+  font-size: 0.9rem;
+}
+
+.risk-label {
+  color: #666;
+  font-weight: 500;
+}
+
+.risk-value {
+  color: #333;
+  font-weight: 600;
+}
+
+.patient-flags {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.flag {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.flag-danger {
+  background: #dc3545;
+  color: white;
+}
+
+.flag-warning {
+  background: #ffc107;
+  color: #333;
+}
+
+.flag-info {
+  background: #17a2b8;
+  color: white;
+}
